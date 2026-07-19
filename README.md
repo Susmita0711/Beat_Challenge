@@ -21,8 +21,8 @@ The SQL creates a profile automatically after a user authenticates, stores quiz 
 
 Use only song previews and artwork you are licensed to distribute.
 
-## Deploy to Netlify
+## Preview
+<img width="1745" height="881" alt="image" src="https://github.com/user-attachments/assets/58af4f5b-09c8-499a-b221-ec5a74de56f4" />
 
-Push this repository to GitHub, import it in Netlify, then use the defaults: build command `npm run build`, publish directory `dist`. The included `netlify.toml` adds the single-page-app redirect. Add the same Supabase variables in **Site configuration → Environment variables**.
+## Live https://beat-challenge-susmita.netlify.app/
 
-In Supabase Auth, add your local URL (`http://localhost:5173`) and Netlify URL to the Redirect URLs list for magic-link sign in. Never commit `.env.local` or a Supabase service-role key.
