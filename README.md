@@ -1,4 +1,5 @@
 # Beat Challenge
+## Live https://beat-challenge-susmita.netlify.app/
 
 A dark, responsive music-quiz game built with React, Vite, Tailwind CSS, and Supabase-ready services.
 
@@ -23,6 +24,8 @@ Use only song previews and artwork you are licensed to distribute.
 
 ## Preview
 <img width="1745" height="881" alt="image" src="https://github.com/user-attachments/assets/58af4f5b-09c8-499a-b221-ec5a74de56f4" />
+<img width="1712" height="867" alt="image" src="https://github.com/user-attachments/assets/7fe2ac2e-d445-410b-a512-5499b1f49a05" />
 
-## Live https://beat-challenge-susmita.netlify.app/
+
+
 
